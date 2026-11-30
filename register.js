@@ -23,13 +23,14 @@ addEventListener("submit", async (event) => {
   }
 
   console.log("error")
+  event.submitter.style.background = "#DB75FF"
 })
 
 function isPasswordValid(registerData) {
   return registerData.password === registerData.password_confirmation
 }
 
-// 1. указать правильный адрес бекенда
-// 2. в случае ошибки делать фон кнопки красным
-// 3. в случае успеха перенаправить на страницу логина
+// 1. указать правильный адрес бекенда +
+// 2. в случае ошибки делать фон кнопки красным +
+// 3. в случае успеха перенаправить на страницу логина +
 // window.location.href = "http://www.w3schools.com"

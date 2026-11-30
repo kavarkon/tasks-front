@@ -15,14 +15,15 @@ addEventListener("submit", async (event) => {
   })
   console.log(response)
 
-  if (response.status === 200) { 
+  if (response.status === 200) {
     console.log("happy path")
     return window.location.href = "http://localhost:5173/tasks"
   }
 
   console.log("error")
+  event.submitter.style.background = "#DB75FF"
 })
 
-// 1. указать правильный адрес бекенда
-// 2. в случае ошибки делать фон кнопки красным
-// 3. в случае успеха перенаправить на страницу задач
+// 1. указать правильный адрес бекенда +
+// 2. в случае ошибки делать фон кнопки красным +
+// 3. в случае успеха перенаправить на страницу задач +
